@@ -1,0 +1,22 @@
+/* Styles for LeetCode Emotional Support Extension */
+
+/* Confetti fall animation */
+@keyframes fall {
+  0% {
+    transform: translateY(-10px) rotate(0deg);
+    opacity: 1;
+  }
+  100% {
+    transform: translateY(100vh) rotate(360deg);
+    opacity: 0;
+  }
+}
+
+.confetti {
+  pointer-events: none;
+}
+
+/* Additional styles if needed */
+.emotional-support-card {
+  /* Styles are set inline in JS for dynamic creation */
+}
